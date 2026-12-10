@@ -1,0 +1,75 @@
+{
+  "features": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "model": "RandomForest",
+  "best_params": {
+    "n_estimators": 200,
+    "min_samples_leaf": 5,
+    "max_features": "log2",
+    "max_depth": 4,
+    "class_weight": null
+  },
+  "metrics": {
+    "accuracy": 0.7337662337662337,
+    "precision": 0.6585365853658537,
+    "recall": 0.5,
+    "f1": 0.5684210526315789,
+    "roc_auc": 0.8079629629629629,
+    "cv_roc_auc": 0.8395127353266887
+  },
+  "metrics_ci": {
+    "accuracy_95ci": [
+      0.6623376623376623,
+      0.7987012987012987
+    ],
+    "roc_auc_95ci": [
+      0.7393709825528008,
+      0.8755308185176746
+    ]
+  },
+  "brier": 0.16954065012703554,
+  "repeated_cv_mean_std": {
+    "accuracy": [
+      0.7598913504795859,
+      0.03372963015060742
+    ],
+    "roc_auc": [
+      0.8382737945492661,
+      0.0358279231414554
+    ],
+    "recall": [
+      0.5487071977638015,
+      0.06477214686708446
+    ]
+  },
+  "logreg_baseline": {
+    "cv_roc_auc": 0.8433637873754153,
+    "accuracy": 0.7077922077922078,
+    "roc_auc": 0.812962962962963
+  },
+  "tuned_threshold": {
+    "threshold": 0.34828291563207286,
+    "accuracy": 0.7402597402597403,
+    "recall": 0.7777777777777778,
+    "specificity": 0.72,
+    "precision": 0.6,
+    "f1": 0.6774193548387096,
+    "confusion": {
+      "tn": 72,
+      "fp": 28,
+      "fn": 12,
+      "tp": 42
+    }
+  },
+  "balanced_training": true,
+  "n_train": 614,
+  "n_test": 154
+}
